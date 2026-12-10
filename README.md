@@ -129,3 +129,4 @@ This should be updated fairly regularly. As usual, **pull requests are encourage
 * [xyd](https://xyd.dev) Open Source Docs Framework for future dev powered by LiveSession. (contributed by [zdunecki](https://github.com/zdunecki))
 * [Jamdesk](https://jamdesk.com/) - MDX-based documentation platform with a local CLI, OpenAPI support, AI-powered search, and custom domain hosting. (contributed by [gbourne1](https://github.com/gbourne1))
 * [Cortex](https://github.com/cortex-docs/cortex) - Generates interactive API documentation and typed SDKs from OpenAPI, AsyncAPI, GraphQL, gRPC, and OpenRPC. (contributed by [Nick C.](https://github.com/nick-csu))
+* [PzzaDocs](https://docs.pzza.works) - MDX documentation framework for Next.js with Shiki code highlighting, KaTeX math, Mermaid diagrams, search, and llms.txt output. (contributed by [pzzaworks](https://github.com/pzzaworks))
