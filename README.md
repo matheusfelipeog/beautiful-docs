@@ -75,6 +75,7 @@ This should be updated fairly regularly. As usual, **pull requests are encourage
 * [Neon Postgres Database](https://neon.tech/docs/introduction) - Comprehensive and user-friendly documentation for Neon's serverless Postgres. Features a clear structure, good use of whitespace, and helpful diagrams to explain concepts. (contributed by [tyaga001](https://github.com/tyaga001/))
 * [Ava CMS](https://ava.addy.zone/docs) - Comprehensive beginner-friendly documentation for a flat-file PHP CMS. Features clear code examples, screenshots, light/dark mode, full text search, interactive headings. (contributed by [adamgreenough](https://github.com/adamgreenough))
 * [Xquik API Documentation](https://docs.xquik.com/) - Clear REST, webhook, MCP, SDK, and workflow guides with copyable examples. The reference documents authentication, pagination, errors, retries, and the OpenAPI contract. (contributed by [kriptoburak](https://github.com/kriptoburak)) Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
+* [LogBrew Documentation](https://docs.logbrew.co/) - Clean multi-language SDK, OpenTelemetry, CLI, and MCP guides with copyable examples, full REST API reference, and plain Markdown endpoints via llms.txt. (contributed by [furkanerday](https://github.com/furkanerday))
 
 ### Writing about Docs
 
