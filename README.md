@@ -75,6 +75,7 @@ This should be updated fairly regularly. As usual, **pull requests are encourage
 * [Neon Postgres Database](https://neon.tech/docs/introduction) - Comprehensive and user-friendly documentation for Neon's serverless Postgres. Features a clear structure, good use of whitespace, and helpful diagrams to explain concepts. (contributed by [tyaga001](https://github.com/tyaga001/))
 * [Ava CMS](https://ava.addy.zone/docs) - Comprehensive beginner-friendly documentation for a flat-file PHP CMS. Features clear code examples, screenshots, light/dark mode, full text search, interactive headings. (contributed by [adamgreenough](https://github.com/adamgreenough))
 * [Xquik API Documentation](https://docs.xquik.com/) - Clear REST, webhook, MCP, SDK, and workflow guides with copyable examples. The reference documents authentication, pagination, errors, retries, and the OpenAPI contract. (contributed by [kriptoburak](https://github.com/kriptoburak)) Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
+* [Taskade Docs](https://docs.taskade.com) - GitBook docs for an AI workspace, built from an open-source repository under CC BY 4.0. The developer home shows a `curl` call for each API and links the live OpenAPI specs, and every page has a Markdown version and an `llms.txt` index. (contributed by [johnxie](https://github.com/johnxie))
 
 ### Writing about Docs
 
