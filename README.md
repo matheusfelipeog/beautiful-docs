@@ -129,3 +129,4 @@ This should be updated fairly regularly. As usual, **pull requests are encourage
 * [xyd](https://xyd.dev) Open Source Docs Framework for future dev powered by LiveSession. (contributed by [zdunecki](https://github.com/zdunecki))
 * [Jamdesk](https://jamdesk.com/) - MDX-based documentation platform with a local CLI, OpenAPI support, AI-powered search, and custom domain hosting. (contributed by [gbourne1](https://github.com/gbourne1))
 * [Cortex](https://github.com/cortex-docs/cortex) - Generates interactive API documentation and typed SDKs from OpenAPI, AsyncAPI, GraphQL, gRPC, and OpenRPC. (contributed by [Nick C.](https://github.com/nick-csu))
+* [clean-jsdoc-theme](https://github.com/ankitskvmdam/clean-jsdoc-theme) - Turns JSDoc or TypeDoc comments plus Markdown guides into a fast static docs site with search, light and dark themes, i18n, and a Markdown copy of every page for LLMs. (contributed by [ankitskvmdam](https://github.com/ankitskvmdam))
