@@ -78,6 +78,7 @@ This should be updated fairly regularly. As usual, **pull requests are encourage
 * [SiftingIO API Documentation](https://sifting.io/docs) - Task-based navigation, endpoint-level request/response examples and an in-page REST request runner, with WebSocket guidance alongside. Live calls require an account and API key. (contributed by [Alper San](https://github.com/aprsn), SiftingIO founder)
 * [LogBrew Documentation](https://docs.logbrew.co/) - Clean multi-language SDK, OpenTelemetry, CLI, and MCP guides with copyable examples, full REST API reference, and plain Markdown endpoints via llms.txt. (contributed by [furkanerday](https://github.com/furkanerday))
 * [Taskade Docs](https://docs.taskade.com) - GitBook docs for an AI workspace, built from an open-source repository under CC BY 4.0. The developer home shows a `curl` call for each API and links the live OpenAPI specs, every page has a Markdown version, and the site has one `llms.txt` index. (contributed by [johnxie](https://github.com/johnxie))
+* [Vaneform Website Traffic API](https://vaneform.com/docs/api) - The same domain lookup appears in curl, JavaScript and Python. Its sample response puts a date and confidence level next to the traffic estimate and gives registration data its own status, so readers can see which parts of a result are usable. (contributed by the Vaneform team)
 
 ### Writing about Docs
 
