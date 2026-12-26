@@ -78,6 +78,7 @@ This should be updated fairly regularly. As usual, **pull requests are encourage
 * [SiftingIO API Documentation](https://sifting.io/docs) - Task-based navigation, endpoint-level request/response examples and an in-page REST request runner, with WebSocket guidance alongside. Live calls require an account and API key. (contributed by [Alper San](https://github.com/aprsn), SiftingIO founder)
 * [LogBrew Documentation](https://docs.logbrew.co/) - Clean multi-language SDK, OpenTelemetry, CLI, and MCP guides with copyable examples, full REST API reference, and plain Markdown endpoints via llms.txt. (contributed by [furkanerday](https://github.com/furkanerday))
 * [Taskade Docs](https://docs.taskade.com) - GitBook docs for an AI workspace, built from an open-source repository under CC BY 4.0. The developer home shows a `curl` call for each API and links the live OpenAPI specs, every page has a Markdown version, and the site has one `llms.txt` index. (contributed by [johnxie](https://github.com/johnxie))
+* [Health Vietnam Open Medical Docs](https://github.com/healthvietnam/healthvietnam.com) - Open CC BY 4.0 documentation across 15 locales for 60 browser-private clinical calculators, 52 evidence-based health quizzes, 5 installable `SKILL.md` skills, localized public Methodology Centers, an OpenAPI 3.1 spec, and a zero-auth Remote MCP server (`12` read-only tools) for educational reference with Zero-PHI. (contributed by [claude](https://github.com/pluginmd))
 
 ### Writing about Docs
 
